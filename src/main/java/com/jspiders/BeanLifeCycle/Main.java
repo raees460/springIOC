@@ -12,9 +12,14 @@ public class Main {
 
         DemoBean demoBean = context.getBean(DemoBean.class);
 
-        demoBean.executeTask();//for execution
+        DemoBean demoBean1 = context.getBean(DemoBean.class);
 
-        context.close();//for destroying bean
+        System.out.println(demoBean1);
+        System.out.println(demoBean);
+
+//        demoBean.executeTask();//for execution
+//
+//        context.close();//for destroying bean
 
         System.out.println("program ends");
     }
